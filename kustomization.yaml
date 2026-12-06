@@ -39,4 +39,4 @@ labels:
 # e cronjob.yaml com a mesma versão.
 images:
   - name: nextcloud
-    newTag: "35.0.2-apache"
+    newTag: "35.0.3-apache"

@@ -6,7 +6,12 @@ metadata:
   # Só foi possível depois de tornar deployment.yaml e cronjob.yaml 100%
   # non-root (ver README, Pendências #4).
   labels:
+    # Software de terceiros (não desenvolvido por nós).
+    lynkado.com.br/owner: third-party
     pod-security.kubernetes.io/enforce: restricted
     pod-security.kubernetes.io/enforce-version: latest
     pod-security.kubernetes.io/audit: restricted
     pod-security.kubernetes.io/warn: restricted
+  annotations:
+    # Repositório com os manifests deste deploy.
+    lynkado.com.br/repo: https://github.com/fabriziorocha/nextcloud
